@@ -1,0 +1,139 @@
+body {
+	margin: 0;
+	font-family: sans-serif;
+}
+
+.aura {
+	background: url("bannerLHP.jpg") no-repeat center center;
+	background-size: cover;
+	width: 100%;
+	padding-top: 12rem;
+	padding-bottom: 12rem;
+	text-align: center !important;
+	color: rgb(255, 196, 0) !important;
+}
+
+.aura h2 {
+	font-size: 2.2rem;
+	margin: 0;
+	-webkit-text-stroke: 4px black;
+	paint-order: stroke fill;
+}
+
+.yapping {
+	background-color: lightgray;
+	text-align: center !important;
+	width: 100%;
+	padding: 2rem 0;
+	box-sizing: border-box;
+}
+
+.hang {
+	display: flex;
+	flex-wrap: wrap;
+	max-width: 100%;
+	padding-right: 3rem;
+	padding-left: 3rem;
+	box-sizing: border-box;
+}
+
+.block36 {
+	flex: 0 0 auto;
+	width: 33.333333%;
+	box-sizing: border-box;
+	padding: 0 1rem;
+}
+
+.chia2 {
+	flex: 0 0 auto;
+	width: 50%;
+	box-sizing: border-box;
+	padding: 1.5rem;
+}
+
+.lore {
+	font-size: 1rem;
+	line-height: 1.5;
+	color: #333333;
+}
+
+.cook {
+	background-color: white;
+	width: 100%;
+	padding: 2rem 0;
+	box-sizing: border-box;
+}
+
+.cook .hang {
+	align-items: center;
+}
+
+.cook img {
+	width: 100%;
+	height: auto;
+	display: block;
+	border-radius: 6px;
+}
+
+.big {
+	font-size: 1.5rem;
+	margin: 0 4.5rem 1.5rem 4.5rem;
+	padding: 0.4rem 0.8rem;
+	border-left: 4px solid rgb(255, 196, 0);
+	background-color: #fffbeb;
+	color: rgb(255, 196, 0);
+	text-transform: uppercase;
+}
+
+.lich {
+	padding: 1rem 4.5rem;
+	box-sizing: border-box;
+}
+
+.tkb {
+	width: 100%;
+	border-collapse: collapse;
+	margin-top: 1rem;
+}
+
+.tkb th,
+.tkb td {
+	border: 1px solid #888888;
+	padding: 0.6rem;
+	text-align: left;
+}
+
+.tkb th {
+	background-color: #e6e6e6;
+}
+
+.thay_trieu_cho_em_10_diem_nha {
+	background-color: lightgray;
+	width: 100%;
+	padding: 2rem 0;
+	box-sizing: border-box;
+}
+
+.thay_trieu_cho_em_10_diem_nha h3 {
+	margin-top: 0;
+}
+
+.thay_trieu_cho_em_10_diem_nha ul {
+	list-style-type: none;
+	padding-left: 0;
+	margin: 0;
+}
+
+.thay_trieu_cho_em_10_diem_nha li {
+	margin-bottom: 0.4rem;
+}
+
+.bam {
+	color: navy;
+	text-decoration: none;
+	font-weight: bold;
+}
+
+.bam:hover {
+	text-decoration: underline;
+}
